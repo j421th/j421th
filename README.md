@@ -6,7 +6,7 @@
 这里沉淀自动化渗透 Agent、SRC 漏洞挖掘流水线和红队工程化的实践记录。
 
 - 📝 **博客**：[j421th.github.io](https://j421th.github.io/) — 漏洞挖掘 / 红队工具 / 安全 Agent 笔记
-- 🌱 **在做**：叩天关 —— 自主攻防 Agent（planner/worker 编排、任务自治闭环）
+- 🌱 **在做**：LLM 驱动的自主攻防 Agent（planner/worker 编排）
 - 📮 **联系**：GitHub Issue 或博客评论区
 
 ---
@@ -24,18 +24,13 @@
 
 ---
 
-## 🛠️ 代表项目
+## 🛠️ 项目
 
 | 项目 | 简介 | 技术栈 |
 |---|---|---|
-| **叩天关** `tianguan` | 自主攻防 Agent：planner/worker 双层编排，SQLite WAL 状态管理，任务自治推进 | Python 3.12 · SQLite |
-| **Swarm 改造版** | 单平台全量 SRC 漏洞挖掘：多蜂后/工蜂协作、认证档管理、线索卡流转 | Python · LLM |
-| **auto_src_hunter** | SRC 漏洞挖掘 Agent（report-only）：triage / hunter / reviewer / synthesis 多角色协作 | Python · DeepSeek |
-| **argus** | 红队资产侦察与漏扫流水线：指纹驱动、资产与漏洞自动收敛为报告 | Go |
-| **auto-pentest-agent-dsh** | 自主黑盒 Web 渗透引擎：Python 主控 + LLM Harness 子 Agent，意图驱动 + skill 知识层 | Python · LLM |
 | **[j421th.github.io](https://j421th.github.io/)** | 个人博客：Hexo + Butterfly，GitHub Actions 自动部署 | Hexo · Markdown |
 
-> ⚠️ 大部分仓库为私有（涉及工作内容），欢迎通过博客交流思路。
+*更多项目整理开源中，敬请期待…*
 
 ---
 
